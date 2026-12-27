@@ -5,6 +5,8 @@ Scripts menu. The picker also searches the public catalog for stations
 by name or call sign. MPD plays the selected stream directly. Manage
 your saved stations on iHeartRadio.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 ## Set up your account
 
 Run the account check in a terminal with Python 3.10 or later.
